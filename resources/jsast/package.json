@@ -1,0 +1,10 @@
+{
+  "name": "jsast",
+  "version": "0.1.0",
+  "private": true,
+  "description": "hive-shape-js helper: the TypeScript compiler API, answering JSON on stdout",
+  "license": "LicenseRef-MITNC-1.1",
+  "dependencies": {
+    "typescript": "5.9.3"
+  }
+}

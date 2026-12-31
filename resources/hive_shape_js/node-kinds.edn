@@ -1,0 +1,93 @@
+{:typescript "5.9.3",
+ :probed-kinds 363,
+ :categories
+ {:isDeclarationStatement
+  ["ClassDeclaration"
+   "EnumDeclaration"
+   "ExportAssignment"
+   "ExportDeclaration"
+   "FunctionDeclaration"
+   "ImportDeclaration"
+   "ImportEqualsDeclaration"
+   "InterfaceDeclaration"
+   "MissingDeclaration"
+   "ModuleDeclaration"
+   "NamespaceExportDeclaration"
+   "TypeAliasDeclaration"],
+  :isVariableStatement ["VariableStatement"],
+  :isClassElement
+  ["ClassStaticBlockDeclaration"
+   "Constructor"
+   "GetAccessor"
+   "IndexSignature"
+   "MethodDeclaration"
+   "PropertyDeclaration"
+   "SemicolonClassElement"
+   "SetAccessor"],
+  :isTypeElement
+  ["CallSignature"
+   "ConstructSignature"
+   "GetAccessor"
+   "IndexSignature"
+   "MethodSignature"
+   "NotEmittedTypeElement"
+   "PropertySignature"
+   "SetAccessor"],
+  :isEnumMember ["EnumMember"]},
+ :declaration-kinds
+ ["CallSignature"
+  "ClassDeclaration"
+  "ClassStaticBlockDeclaration"
+  "ConstructSignature"
+  "Constructor"
+  "EnumDeclaration"
+  "EnumMember"
+  "ExportAssignment"
+  "ExportDeclaration"
+  "FunctionDeclaration"
+  "GetAccessor"
+  "ImportDeclaration"
+  "ImportEqualsDeclaration"
+  "IndexSignature"
+  "InterfaceDeclaration"
+  "MethodDeclaration"
+  "MethodSignature"
+  "MissingDeclaration"
+  "ModuleDeclaration"
+  "NamespaceExportDeclaration"
+  "NotEmittedTypeElement"
+  "PropertyDeclaration"
+  "PropertySignature"
+  "SemicolonClassElement"
+  "SetAccessor"
+  "TypeAliasDeclaration"
+  "VariableStatement"],
+ :kinds
+ {"CallSignature" :js/call-signature,
+  "ClassDeclaration" :js/class,
+  "ClassStaticBlockDeclaration" :js/class-static-block,
+  "ConstructSignature" :js/construct-signature,
+  "Constructor" :js/constructor,
+  "EnumDeclaration" :js/enum,
+  "EnumMember" :js/enum-member,
+  "ExportAssignment" :js/export-assignment,
+  "ExportDeclaration" :js/export,
+  "FunctionDeclaration" :js/function,
+  "GetAccessor" :js/get-accessor,
+  "ImportDeclaration" :js/import,
+  "ImportEqualsDeclaration" :js/import-equals,
+  "IndexSignature" :js/index-signature,
+  "InterfaceDeclaration" :js/interface,
+  "MethodDeclaration" :js/method,
+  "MethodSignature" :js/method-signature,
+  "MissingDeclaration" :js/missing,
+  "ModuleDeclaration" :js/module,
+  "NamespaceExportDeclaration" :js/namespace-export,
+  "NotEmittedTypeElement" :js/not-emitted-type-element,
+  "PropertyDeclaration" :js/property,
+  "PropertySignature" :js/property-signature,
+  "SemicolonClassElement" :js/semicolon-class-element,
+  "SetAccessor" :js/set-accessor,
+  "TypeAliasDeclaration" :js/type-alias,
+  "VariableStatement" :js/variable},
+ :collisions {}}

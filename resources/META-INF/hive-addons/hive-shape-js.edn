@@ -1,0 +1,12 @@
+{:addon/id           "hive.shape.js"
+ :addon/kind         :addon
+ :addon/type         :native
+ :addon/init-ns      "hive-shape-js.js-init"
+ :addon/init-fn      "addon-ctor"
+ :addon/dependencies #{"hive.shape"}
+ :addon/requires-capabilities #{:shape/lang-tiers}
+ :addon/capabilities #{:shape/lang-tier :health-reporting}
+ :addon/description  "The JavaScript and TypeScript language tiers: the TypeScript compiler API behind a node helper, one IAddon registering :javascript (js, mjs, cjs, jsx) and :typescript (ts, mts, cts, tsx) into hive-shape's tier registry, parser as oracle, sourced from hive-shape-js"
+ ;; The manifest enum is :beta | :dormant | :experimental | :stable.
+ :addon/maturity :experimental
+ :addon/trust-class :foss}

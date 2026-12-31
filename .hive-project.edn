@@ -1,0 +1,6 @@
+{:project-id  "hive-shape-js"
+ :parent      "hive"
+ :description "The JavaScript and TypeScript LangTiers for hive-shape: TypeScript compiler API AST, parser as oracle"
+ :license     "LicenseRef-MITNC-1.1"
+ :language    :clojure
+ :carto {:source-roots ["dev" "resources" "src" "test"]}}

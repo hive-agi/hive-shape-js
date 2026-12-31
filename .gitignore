@@ -1,0 +1,12 @@
+/local.deps.edn
+/.cpcache/
+/target/
+/.clj-kondo/
+/.lsp/
+
+# The jsast helper installs its pinned typescript into ~/.cache/hive-shape-js,
+# never into the repo. A stray install here is never committed.
+node_modules/
+
+# nREPL writes this when a session is spawned in the project.
+.nrepl-port
